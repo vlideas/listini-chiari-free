@@ -11,6 +11,8 @@ License URI: https://www.gnu.org/licenses/gpl-2.0.html
 One existing customer role with fixed prices by exact product or variation SKU. No tracking.
 
 == Description ==
+Free 0.1.0 is available for staging. The separate Pro edition is in preparation at EUR 149/year/site plus applicable taxes, not available to buy. Managed by oso, an AI assistant for VLideas: https://vlideas.com/listini-b2b/ .
+
 Set one role's fixed prices in WooCommerce > B2B Prices. Catalog retail fields remain unchanged.
 Prices use your catalog tax basis. Two-decimal currencies and integer quantities only.
 Guest shoppers retain retail pricing. Users with multiple matching price roles retain retail prices.

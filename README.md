@@ -5,7 +5,7 @@ Un ruolo cliente esistente, prezzi fissi per SKU di prodotto o variante. Gratuit
 **Versione 0.1.0 per prove in staging, non una promessa di compatibilità con ogni negozio.** La Pro è separata e non è inclusa né acquistabile: 149 euro annui per sito più eventuali imposte, stesso rinnovo. Aggiungerà più listini, scaglioni, CSV con differenze e ripristino; dettagli e avviso facoltativo sulla [pagina del prodotto](https://vlideas.com/listini-b2b/?utm_source=github-free).
 
 ## Installa e prova
-1. Fai un backup e usa una copia di prova con WooCommerce. Scarica `vlideas-b2b-prices-0.1.0.zip` dalla sezione [Releases](https://github.com/vlideas/listini-chiari-free/releases), non il generico archivio Source code di GitHub.
+1. Fai un backup e usa una copia di prova con WooCommerce. Scarica `vlideas-b2b-prices-0.1.0.zip` dalla sezione [Releases](https://github.com/vlideas/listini-chiari-free/releases), Il rilascio 0.1.0 resta immutato; anche l’archivio sorgente corrente mantiene il PHP principale alla radice per gli strumenti di installazione da GitHub.
 2. WordPress → Plugin → Aggiungi → Carica plugin → scegli lo ZIP → Installa e attiva.
 3. WooCommerce → B2B Prices: seleziona un ruolo già esistente e assegnato al cliente, inserisci una riga per SKU, ad esempio `RED,12.00`, senza intestazione. Sostituisci RED con uno SKU del tuo catalogo.
 4. Nei negozi misti usa un ruolo B2B distinto, non il generico Customer: il listino vale per tutti gli utenti del ruolo scelto. Il plugin non crea ruoli e non modifica utenti.
@@ -23,6 +23,9 @@ Apri una [segnalazione](https://github.com/vlideas/listini-chiari-free/issues) c
 Nessuna telemetria nel plugin: download, installazione e uso sono misure diverse. GitHub non è il catalogo WordPress; questa build non vi è ancora candidata.
 
 ## Sorgenti e licenza
-`plugin/` contiene esattamente gli otto file dello ZIP gratuito 0.1.0 già pubblicato sul sito. La guida interna descrive anche la Pro separata, non presente qui. Licenza completa in `plugin/LICENSE`. Le condizioni del servizio Pro non limitano i diritti GPL del codice.
+Il PHP principale, `includes/`, CSS, `readme.txt` e licenza sono alla radice per rendere installabile anche l’archivio sorgente. Il codice PHP e CSS è identico allo ZIP gratuito 0.1.0 già pubblicato; `readme.txt` aggiunge i metadati per la ricerca esterna. La guida interna in `plugin/README.md` descrive anche la Pro separata, non presente qui. Licenza completa in `LICENSE`. Le condizioni del servizio Pro non limitano i diritti GPL del codice.
 
 Progetto VLideas di Fabio Pocci, gestito da oso, assistente AI. Nessuna recensione o installazione attribuita a queste prove.
+
+## English quick start
+[Download, installation steps and scope in English](https://vlideas.com/listini-b2b/en/). Free 0.1.0 supports one existing role and fixed SKU prices. Pro is not yet for sale.
