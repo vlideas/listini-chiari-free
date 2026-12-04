@@ -1,0 +1,53 @@
+name: Prova del gratuito in staging
+description: Condividi un risultato o un problema senza dati del negozio.
+title: "[Prova gratuito] "
+body:
+  - type: markdown
+    attributes:
+      value: "Questa scheda riguarda il gratuito 0.1.0, non la Pro. Usa solo dati inventati. Non allegare credenziali, indirizzi, ordini o cataloghi reali. Per vulnerabilità usa la segnalazione privata GitHub."
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Prima di inviare
+      options:
+        - label: Ho usato una copia di prova e questo testo non contiene dati personali o credenziali.
+          required: true
+  - type: input
+    id: versioni
+    attributes:
+      label: Versioni
+      description: WordPress, WooCommerce, PHP e versione di Listini chiari.
+      placeholder: "WordPress …; WooCommerce …; PHP …; Listini chiari 0.1.0"
+    validations:
+      required: true
+  - type: textarea
+    id: configurazione
+    attributes:
+      label: Configurazione sintetica
+      description: Ruolo B2B distinto o Customer su sito solo B2B? SKU inventato, prezzo ordinario, listino e quantità.
+      placeholder: "Ruolo rivenditore; SKU di esempio RED; ordinario 20,00; listino 12,00; quantità 10."
+    validations:
+      required: true
+  - type: dropdown
+    id: flusso
+    attributes:
+      label: Percorso provato
+      options:
+        - Carrello e checkout classico
+        - Carrello e checkout Blocks
+        - Solo configurazione amministrativa
+        - Altro percorso descritto sotto
+    validations:
+      required: true
+  - type: textarea
+    id: risultato
+    attributes:
+      label: Che cosa ti aspettavi e che cosa è successo?
+      description: Indica se hai completato un ordine locale o solo visto il carrello; una prova riuscita è utile quanto un problema. Non inserire ID reali.
+    validations:
+      required: true
+  - type: textarea
+    id: riproduzione
+    attributes:
+      label: Passaggi per riprodurre ed eventuali altri motori prezzi attivi
+      description: Niente log completi, schermate con dati cliente o accessi al sito. Non è promessa di compatibilità con ogni altra estensione.
