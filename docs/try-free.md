@@ -42,6 +42,14 @@ Use a decimal point and at most two decimal places. Click **Save fixed prices** 
 
 These are fixed unit prices at every supported quantity, not quantity breaks. Enter prices on the same tax basis as your WooCommerce catalogue. Here they are tax-exclusive; this is not a VAT exemption.
 
+### Find the Free controls
+
+![Free 0.1.0: Existing role selector, fixed SKU-price rows and Save fixed prices button](images/free-fixed-prices.png)
+
+*Real Free 0.1.0, cropped to the settings form with Pro disabled. The saved fixture shows an existing **Reseller** role and an extra `BROWSER-SIMPLE` row. For this exercise, use **Customer** and replace the entire text area with only the two lines above: `RED,12.00` and `BLUE,15.00`. Their prices match the screenshot. Do not copy the extra row or create another role.*
+
+[Open the screenshot at full size](images/free-fixed-prices.png) if the labels are too small on your phone. The screenshot shows settings, not a completed order; the order check and expected EUR 135.00 product subtotal follow below.
+
 ## 4. Check the customer, order and ordinary-price fallback
 
 In a separate browser session, sign in as the synthetic Customer, not as the administrator. Add **10 RED and 1 BLUE** to the cart.
