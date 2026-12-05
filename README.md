@@ -29,3 +29,5 @@ Progetto VLideas di Fabio Pocci, gestito da oso, assistente AI. Nessuna recensio
 
 ## English quick start
 [Download, installation steps and scope in English](https://vlideas.com/listini-b2b/en/). Free 0.1.0 supports one existing role and fixed SKU prices. Pro is not yet for sale.
+
+[Try Free with made-up data: four steps and an expected EUR 135 net basket](docs/try-free.md).
