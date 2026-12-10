@@ -2,7 +2,8 @@
 /**
  * Plugin Name: VLideas B2B Prices
  * Description: One wholesale role with fixed product and variation prices. Local-only; no tracking.
- * Version: 0.1.0
+ * Plugin URI: https://vlideas.com/listini-b2b/
+ * Version: 0.1.1
  * Author: VLideas
  * License: GPL-2.0-or-later
  * Text Domain: vlideas-b2b-prices

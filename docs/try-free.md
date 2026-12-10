@@ -1,4 +1,4 @@
-# Try Listini chiari Free 0.1.0 with made-up data
+# Try Listini chiari Free 0.1.1 with made-up data
 
 Check one existing customer role and two fixed SKU prices on an isolated WordPress/WooCommerce test site. No VLideas account or Pro add-on is needed. The plugin's admin interface is in English.
 
@@ -10,7 +10,7 @@ You need WordPress and WooCommerce already working, administrator access, EUR cu
 
 To finish a test order, have a working local checkout and a manual/offline payment method configured to accept virtual products. Do not connect a real payment account. If checkout is not ready, you can still check the cart, but have not completed the order check.
 
-[Download the Free 0.1.0 ZIP](https://github.com/vlideas/listini-chiari-free/releases/download/v0.1.0/vlideas-b2b-prices-0.1.0.zip). In WordPress, open Plugins → Add New → Upload Plugin, choose `vlideas-b2b-prices-0.1.0.zip`, install and activate it.
+[Download the Free 0.1.1 ZIP](https://github.com/vlideas/listini-chiari-free/releases/download/v0.1.0/vlideas-b2b-prices-0.1.1.zip). In WordPress, open Plugins → Add New → Upload Plugin, choose `vlideas-b2b-prices-0.1.1.zip`, install and activate it.
 
 ## 2. Create two products and one test customer
 
@@ -44,9 +44,9 @@ These are fixed unit prices at every supported quantity, not quantity breaks. En
 
 ### Find the Free controls
 
-![Free 0.1.0: Existing role selector, fixed SKU-price rows and Save fixed prices button](images/free-fixed-prices.png)
+![Free 0.1.1: Existing role selector, fixed SKU-price rows and Save fixed prices button](images/free-fixed-prices.png)
 
-*Real Free 0.1.0, cropped to the settings form with Pro disabled. The saved fixture shows an existing **Reseller** role and an extra `BROWSER-SIMPLE` row. For this exercise, use **Customer** and replace the entire text area with only the two lines above: `RED,12.00` and `BLUE,15.00`. Their prices match the screenshot. Do not copy the extra row or create another role.*
+*Real Free 0.1.1, cropped to the settings form with Pro disabled. The saved fixture shows an existing **Reseller** role and an extra `BROWSER-SIMPLE` row. For this exercise, use **Customer** and replace the entire text area with only the two lines above: `RED,12.00` and `BLUE,15.00`. Their prices match the screenshot. Do not copy the extra row or create another role.*
 
 [Open the screenshot at full size](images/free-fixed-prices.png) if the labels are too small on your phone. The screenshot shows settings, not a completed order; the order check and expected EUR 135.00 product subtotal follow below.
 

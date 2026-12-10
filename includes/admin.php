@@ -22,7 +22,9 @@ function vlideas_b2b_admin() {
                 if (trim($row) === '') { continue; }
                 $cells = str_getcsv($row, ',', '"', '');
                 if (count($cells) !== 2) { throw new InvalidArgumentException('Each row must be SKU,price.'); }
-                $id = wc_get_product_id_by_sku(trim($cells[0]));
+                $sku = trim($cells[0]);
+                if ($sku === '') { throw new InvalidArgumentException('SKU must not be empty. No prices were saved.'); }
+                $id = wc_get_product_id_by_sku($sku);
                 if (!$id || isset($items[$id]) || !wc_get_product($id)->is_type(['simple','variation'])) { throw new InvalidArgumentException('Unknown, duplicate or unsupported SKU: '.$cells[0]); }
                 $items[$id] = vlideas_b2b_money(trim($cells[1]));
             }
@@ -40,7 +42,7 @@ function vlideas_b2b_admin() {
     foreach ($config['items'] as $id=>$price) { $p=wc_get_product($id); if ($p) { $text[]= '"'.str_replace('"','""',$p->get_sku()).'",'.number_format($price/100,2,'.',''); } }
     echo esc_textarea(implode("\n", $text)).'</textarea></label></p><p>Saving replaces the whole free table. An empty table clears it. No import is applied partially.</p>';
     submit_button('Save fixed prices', 'primary', 'vlideas_b2b_save');
-    echo '</form><hr><h2>Pro is a separate add-on</h2><p>Multiple roles, quantity tiers, CSV differences, explicit blank handling and configuration snapshots. 149 €/year per site, including renewals; twelve months of updates/support. The purchased version does not stop working without renewal. No checkout or license service is enabled in this build.</p></div>';
+    echo '</form><hr><h2>Pro is a separate add-on</h2><p>Multiple roles, quantity tiers, CSV differences, explicit blank handling and configuration snapshots. Planned price: 149 €/year per site plus applicable taxes, including renewals; twelve months of updates/support. The purchased version does not stop working without renewal. Pro is in preparation and is not available to purchase. Free remains fully usable without an account or subscription.</p><p><a href="'.esc_url('https://vlideas.com/listini-b2b/#prezzo').'" rel="noreferrer noopener">Pro details and planned price (external website)</a></p></div>';
 }
 
 /** Escaped, readable summaries for this plugin's own stored minor-unit prices. */

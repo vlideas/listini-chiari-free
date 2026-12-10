@@ -1,4 +1,4 @@
-# VLideas B2B Prices — guida 0.1.0 (anteprima locale)
+# VLideas B2B Prices — Free 0.1.1 e guida alla Pro separata
 
 Due plugin installabili separatamente. Il gratuito funziona da solo; Pro richiede gratuito e WooCommerce. Nessuna scadenza tecnica, chiamata di licenza, telemetria, servizio remoto o pagamento integrato.
 
@@ -22,7 +22,7 @@ Il gratuito e Pro sono pacchetti distinti. A parità di ruolo la tabella Pro pre
 - Ruoli e utenti si creano/assegnano tramite gli strumenti del sito, non questo plugin. Snapshot non contiene appartenenze utenti, impostazioni gratuite, catalogo, coupon o tasse; vecchi ordini non vengono modificati. Niente migrazione automatica da Tiered/B2BKing.
 - Nessuna compatibilità dichiarata con altri motori prezzi, multi-valuta, bundle, subscriptions, quantità frazionarie, object cache distribuita o import concorrenti. Usare staging prima di un negozio reale.
 - Scritture Pro serializzate con lock option e controllo revisione. Crash durante la scrittura può lasciare il lock: non è implementato un recupero automatico e non si deve cancellarlo se un processo di import è attivo. È un limite operativo, non un ripristino database completo.
-- UI amministrativa con tabelle leggibili e CSS responsivo; prima revisione completata, 50/60, 15 misure senza overflow a 1440/390/320. Corretti pulsanti Restore e persistenza dei valori della spiegazione. Messaggi attuali in inglese. Nessuna pubblicazione WordPress.org, pagina, checkout o account realizzati da questa build.
+- UI amministrativa con tabelle leggibili e CSS responsivo; prima revisione completata, 50/60, 15 misure senza overflow a 1440/390/320. Corretti pulsanti Restore e persistenza dei valori della spiegazione. Messaggi attuali in inglese. Nessuna pubblicazione WordPress.org da questa build. Il gratuito 0.1.1 corregge il rifiuto degli SKU vuoti; la Pro resta separata e non acquistabile. Il pacchetto 0.1.0 rimane nello storico, non è la versione consigliata.
 
 ## Sviluppo e prove ripetibili (solo checkout sorgente)
 Dalla root workspace:
@@ -30,14 +30,22 @@ Dalla root workspace:
 PHP=/home/openclaw/.openclaw/tmp/moodle-runtime-22/php
 $PHP projects/b2b-price-lists/tests/engine.php
 $PHP projects/b2b-price-lists/tests/csv.php
-sh projects/b2b-price-lists/tests/run-runtime.sh
-B2B_HPOS=1 sh projects/b2b-price-lists/tests/run-runtime.sh
-python3 projects/b2b-price-lists/tests/build.py
+python3 projects/b2b-price-lists/tests/build.py --candidate
 ```
-Il runner ricostruisce i due ZIP, ne estrae il contenuto in cartella temporanea e avvia WordPress reale SQLite/WASM con WooCommerce scaricato da WordPress.org, attiva entrambi i plugin e usa solo dati sintetici. Il risultato viene copiato in tests/runtime-results.json solo dopo esito positivo, non ricicla risultati precedenti. Nessuna installazione di sistema o servizio permanente.
+Il build con `--candidate` crea soltanto `plugin/dist/candidates/vlideas-b2b-prices-0.1.1.zip`. I due ZIP `plugin/dist/*.zip` e lo ZIP pubblico `site/download/vlideas-b2b-prices-0.1.0.zip` restano congelati; il build senza argomenti rifiuta di sovrascriverli con sorgenti di versione diversa. Il candidato contiene solo Free, non Pro.
+
+Il runner esteso `tests/run-runtime.sh` ora consuma il candidato Free e la Pro 0.1.0 congelata, senza sovrascrivere le release; se in futuro si cambia il sorgente Pro occorre confezionare anche quella versione separatamente. Avvia WordPress SQLite/WASM con un download WooCommerce: non è stato eseguito per questo cambiamento informativo. Le prove precedenti restano storiche. Per il controllo leggero con WordPress già presente, estrai il candidato in una cartella temporanea, rendi WooCommerce disponibile nella stessa cartella plugin e usa `B2B_WP_ROOT`, `B2B_PLUGIN_DIR` e `B2B_EXPECT_VERSION=0.1.1` con `tests/pro-link.php`. Non scarica o avvia server; legge soltanto fixture esistenti, senza salvare listini o ordini.
+
+## Percorso Free → informazioni Pro
+Il candidato 0.1.1 aggiunge Plugin URI, readme e un unico collegamento testuale **dopo il modulo di salvataggio** in WooCommerce → B2B Prices. Destinazione: https://vlideas.com/listini-b2b/#prezzo, confronto pubblico già esistente. Nessun popup, banner globale, redirect di attivazione, widget, installatore Pro o link nel negozio. Il link non invia ruolo, SKU, email o identificatori di negozio, né aggiunge parametri di attribuzione. Nessuna chiamata esterna dal plugin; il browser apre la pagina esterna soltanto su clic volontario. Quella pagina usa il proprio contatore e un modulo di interesse facoltativo con consenso e informativa: non è telemetria del plugin né requisito per usarlo.
+
+Prezzo previsto Pro: 149 €/anno per sito più imposte, stesso rinnovo. Pro in preparazione, non acquistabile; nessun checkout live o download Pro nel candidato. Il gratuito permanente continua a funzionare interamente e senza account. La release 0.1.0 già pubblica non contiene ancora questo percorso: non sostituirla sotto lo stesso numero.
 
 ## Offerta, non checkout
 Pro prevista a 149 €/anno per sito, rinnovo 149 €, dodici mesi di aggiornamenti/supporto. Uso permanente della versione acquistata; non manutenzione illimitata né compatibilità futura garantita. Questa build è preparazione locale: nessuna licenza venduta o collaudo di pagamento.
 
 ## Licenza del codice e copertura del servizio
 Codice Free e Pro sotto GNU GPL versione 2 o successiva; testo integrale incluso in LICENSE in entrambi i pacchetti. I 149 euro annui coprono fornitura, aggiornamenti e assistenza per un sito, non un divieto di usare, modificare o ridistribuire il codice nei termini GPL. Una futura credenziale di download autenticherà l'accesso al servizio, non spegnerà il codice già installato. Le condizioni del vecchio kit matrimonio non si applicano a questo plugin.
+
+## Manutenzione 0.1.1
+Rifiutati esplicitamente gli SKU vuoti o composti da soli spazi prima della ricerca nel catalogo. WooCommerce può associare una ricerca vuota a un prodotto privo di SKU: una riga come `,1.00` non deve assegnargli un prezzo. L’intero salvataggio viene rifiutato, anche dopo righe valide. Lo SKU letterale `0` resta valido e la tabella completamente vuota continua a cancellare i prezzi del plugin. Nessuna evidenza di negozi reali interessati.
