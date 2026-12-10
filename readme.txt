@@ -40,6 +40,6 @@ Product-page privacy policy: https://vlideas.com/listini-b2b/privacy/
 == Changelog ==
 = 0.1.1 =
 Reject empty and whitespace-only SKUs before WooCommerce lookup, preserving the previous table on any invalid row.
-Unreleased candidate: contextual Pro information link and product metadata. Free pricing behavior unchanged.
+Includes contextual Pro information and product metadata from the earlier candidate; no new pricing features.
 = 0.1.0 =
 Initial local development build.
