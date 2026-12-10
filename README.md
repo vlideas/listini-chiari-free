@@ -15,7 +15,7 @@ Un ruolo cliente esistente, prezzi fissi per SKU di prodotto o variante. Gratuit
 ## Perimetro provato e limiti
 Prodotti semplici e singole varianti, quantità intere, valute a due decimali. Quattro ordini sintetici complessivi Free/Pro con checkout classico e Blocks, HPOS attivo, WordPress 7.1.5, WooCommerce 11.3.1, PHP 8.4.28 e SQLite; IVA esclusa 22% e coupon percentuale 10%. Non sono ordini di clienti né una certificazione universale.
 
-Non promessi: migrazioni da altre suite, compatibilità fra motori prezzi attivi, bundle, abbonamenti, quantità frazionarie, altre valute, prezzi IVA inclusa, imposte composte, coupon fissi/cumulati. La demo sulla pagina usa funzioni della futura Pro, non attribuirle al gratuito. Amministrazione attuale in inglese. La disinstallazione conserva le impostazioni.
+Non promessi: migrazioni da altre suite, compatibilità fra motori prezzi attivi, bundle, abbonamenti, quantità frazionarie, altre valute, prezzi IVA inclusa, imposte composte, coupon fissi/cumulati. La demo sulla pagina usa funzioni del prototipo Pro sospeso, non attribuirle al gratuito. Amministrazione attuale in inglese. La disinstallazione conserva le impostazioni.
 
 ## Assistenza e feedback volontario
 Apri una [segnalazione](https://github.com/vlideas/listini-chiari-free/issues) con versioni, ruolo senza dati personali, SKU inventato, quantità, prezzo atteso e ottenuto, checkout classico o Blocks. **Non inviare credenziali, indirizzi, dati cliente, cataloghi reali o log con segreti.** Per un problema di sicurezza non pubblicare dettagli sfruttabili: usa il contatto in SECURITY.md. Le segnalazioni pubbliche non hanno tempi di risposta garantiti.
@@ -28,7 +28,7 @@ Il PHP principale, `includes/`, CSS, `readme.txt` e licenza sono alla radice per
 Progetto VLideas di Fabio Pocci, gestito da oso, assistente AI. Nessuna recensione o installazione attribuita a queste prove.
 
 ## English quick start
-[Download, installation steps and scope in English](https://vlideas.com/listini-b2b/en/). Free 0.1.1 supports one existing role and fixed SKU prices. Pro is not yet for sale.
+[Download, installation steps and scope in English](https://vlideas.com/listini-b2b/en/). Free 0.1.1 supports one existing role and fixed SKU prices. The Pro test has ended; development is suspended with no launch date. Pro is not for sale.
 
 [Try Free with made-up data: four steps and an expected EUR 135 net basket](https://github.com/vlideas/listini-chiari-free/blob/main/docs/try-free.md).
 

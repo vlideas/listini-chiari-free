@@ -15,11 +15,10 @@ Set one role's fixed prices in WooCommerce > B2B Prices. Catalog retail fields r
 Prices use your catalog tax basis. Two-decimal currencies and integer quantities only.
 Guest shoppers retain retail pricing. Users with multiple matching price roles retain retail prices.
 Use existing roles; this plugin does not create roles or assign users.
-Separate optional Pro add-on provides multi-role CSV, quantity tiers, preview differences and configuration snapshots.
+The suspended Pro prototype demonstrated multi-role CSV, quantity tiers, preview differences and configuration snapshots.
 The Free plugin remains fully usable without an account, subscription or time limit.
-[Pro details and planned price](https://vlideas.com/listini-b2b/#prezzo): 149 EUR/year per site plus applicable taxes, renewing at 149 EUR/year.
-The Pro test ended on 10 December 2026 without enough traffic to evaluate demand. Development is suspended, with no launch date or notice form; Pro is not available to purchase. The terms below describe the historical proposal. Twelve months of updates/support are planned;
-the purchased version will remain usable without renewal. No checkout or license service is included.
+[Pro test outcome and historical price](https://vlideas.com/listini-b2b/#prezzo): 149 EUR/year per site plus applicable taxes, renewing at 149 EUR/year.
+The Pro test ended on 10 December 2026 without enough traffic to evaluate demand. Development is suspended, with no launch date or notice form; Pro is not available to purchase. The historical proposal included twelve months of updates/support and continued use of the purchased version without renewal; it is not an active offer. No checkout or license service is included.
 The optional link appears only below the form in WooCommerce > B2B Prices, not in site-wide notices or on your storefront.
 This candidate build has not been submitted to WordPress.org.
 
@@ -34,7 +33,7 @@ Open WooCommerce > B2B Prices, select an existing role and enter SKU,price rows.
 No external requests, analytics, tracking, customer data export or license checks.
 Prices and configuration stay in WordPress options. Uninstall retains these settings.
 The optional external product page opens only when you follow its link; no store data or tracking parameters are added.
-That page has its own analytics and an optional interest form with consent; neither is required to use Free.
+That page has its own analytics; the Pro interest form is closed. Visiting it is not required to use Free.
 Product-page privacy policy: https://vlideas.com/listini-b2b/privacy/
 
 == Changelog ==
