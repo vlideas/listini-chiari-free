@@ -2,7 +2,7 @@
 
 Un ruolo cliente esistente, prezzi fissi per SKU di prodotto o variante. Gratuito permanente, GPLv2 o successiva, senza telemetria, richieste esterne o verifica di licenza.
 
-**Versione 0.1.1 per prove in staging, non una promessa di compatibilità con ogni negozio.** La Pro è separata e non è inclusa né acquistabile: 149 euro annui per sito più eventuali imposte, stesso rinnovo. Aggiungerà più listini, scaglioni, CSV con differenze e ripristino; dettagli e avviso facoltativo sulla [pagina del prodotto](https://vlideas.com/listini-b2b/?utm_source=github-free).
+**Versione 0.1.1 per prove in staging, non una promessa di compatibilità con ogni negozio.** Il test della Pro si è concluso il 10 dicembre 2026 senza pubblico sufficiente: sviluppo sospeso, nessuna data di lancio, nessun acquisto o avviso attivabile. Il gratuito e l’assistenza restano disponibili. Il prezzo storico dell’offerta provata era 149 euro annui per sito più imposte, stesso rinnovo, per più listini, scaglioni, CSV con differenze e ripristino. Esito e demo sulla [pagina del prodotto](https://vlideas.com/listini-b2b/?utm_source=github-free).
 
 ## Installa e prova
 1. Fai un backup e usa una copia di prova con WooCommerce. Scarica `vlideas-b2b-prices-0.1.1.zip` dalla sezione [Releases](https://github.com/vlideas/listini-chiari-free/releases), Il rilascio storico 0.1.0 resta immutato; anche l’archivio sorgente corrente mantiene il PHP principale alla radice per gli strumenti di installazione da GitHub.

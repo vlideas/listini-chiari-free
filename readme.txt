@@ -18,7 +18,7 @@ Use existing roles; this plugin does not create roles or assign users.
 Separate optional Pro add-on provides multi-role CSV, quantity tiers, preview differences and configuration snapshots.
 The Free plugin remains fully usable without an account, subscription or time limit.
 [Pro details and planned price](https://vlideas.com/listini-b2b/#prezzo): 149 EUR/year per site plus applicable taxes, renewing at 149 EUR/year.
-Pro is in preparation and is not available to purchase. Twelve months of updates/support are planned;
+The Pro test ended on 10 December 2026 without enough traffic to evaluate demand. Development is suspended, with no launch date or notice form; Pro is not available to purchase. The terms below describe the historical proposal. Twelve months of updates/support are planned;
 the purchased version will remain usable without renewal. No checkout or license service is included.
 The optional link appears only below the form in WooCommerce > B2B Prices, not in site-wide notices or on your storefront.
 This candidate build has not been submitted to WordPress.org.
